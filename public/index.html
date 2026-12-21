@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>EcoPath | Pollution-aware routing demo</title>
+    
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+
+  </head>
+  <body>
+    <header class="top">
+      <div class="brand">◉ EcoPath</div>
+      <div class="tag">BTech Major Project · Prototype</div>
+    </header>
+    <main class="wrap">
+      <section class="intro">
+        <h1>Find a cleaner route</h1>
+        <p>
+          Compare the fastest path with a lower-exposure path that respects your
+          time budget.
+        </p>
+      </section>
+      <div class="grid">
+        <section class="panel">
+          <h2>Plan your journey</h2>
+          <div class="field">
+            <label for="from">START LOCATION</label
+            ><input
+              id="from"
+              type="text"
+              autocomplete="off"
+              placeholder="Type a place in Visakhapatnam"
+            /><button id="fromSearch" type="button">Search start</button>
+            <div id="fromSuggestions" class="place-suggestions" hidden></div>
+          </div>
+          <div class="field">
+            <label for="to">DESTINATION</label
+            ><input
+              id="to"
+              type="text"
+              autocomplete="off"
+              placeholder="Type a place in Visakhapatnam"
+            /><button id="toSearch" type="button">Search destination</button>
+            <div id="toSuggestions" class="place-suggestions" hidden></div>
+          </div>
+          <div class="field">
+            <label for="mode">TRAVEL MODE</label
+            ><select id="mode">
+              <option>Walking</option>
+              <option>Cycling</option>
+              <option>Bike</option>
+              <option>Car</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="budget">MAX JOURNEY TIME (MINUTES)</label
+            ><input id="budget" type="number" min="8" max="240" value="90" />
+          </div>
+          <button id="plan">Compare routes</button>
+          <p class="note">
+            Type a place, click Search, then select a result. Search is limited
+            to the Visakhapatnam demo area. Exposure is modeled from a station
+            reading and assumed road-class factors; it is not measured on each
+            road.
+          </p>
+        </section>
+        <section>
+          <div class="mapbox">
+            <div class="maphead">
+              <span>Visakhapatnam · OpenStreetMap road extract</span
+              ><span id="mapMode">Walking</span>
+            </div>
+            <div
+              id="leafletMap"
+              class="map"
+              role="application"
+              aria-label="OpenStreetMap of Visakhapatnam"
+            ></div>
+            <div class="legend">
+              <span
+                ><i class="dot fast-dot"></i>Fastest route
+                (dashed)</span
+              ><span
+                ><i class="dot clean-dot"></i>Lower exposure
+                within budget</span
+              ><span
+                ><i class="dot pareto-dot"></i
+                >Pollution-weighted Dijkstra (dotted)</span
+              >
+            </div>
+          </div>
+          <div class="results">
+            <div class="metric">
+              <small>FASTEST ROUTE</small><strong id="fastTime">—</strong>
+            </div>
+            <div class="metric">
+              <small>RECOMMENDED</small><strong id="cleanTime">—</strong>
+            </div>
+            <div class="metric">
+              <small>EST. EXPOSURE REDUCTION</small
+              ><strong id="reduction">—</strong>
+            </div>
+          </div>
+          <div class="status" id="status">
+            Choose a journey and compare routes to see the prototype results.
+          </div>
+          <div class="metric air-quality-card">
+            <small>CREA · BACKGROUND PM₂.₅ GRID</small>
+            <strong id="gridValue" class="reading-value">Loading…</strong>
+            <div id="gridMeta" class="note">
+              Route costs use the city-area grid estimate at each road-segment
+              midpoint.
+            </div>
+            <small class="air-quality-label">
+              OPENAQ · GVM CORPORATION STATION
+            </small>
+            <strong id="airValue" class="reading-value">Not loaded</strong>
+            <div id="airMeta" class="note">
+              Reference station only. Route costs use the CREA gridded September
+              2026 PM₂.₅ estimate and a relative road-class factor.
+            </div>
+            <button id="loadAir" type="button">
+              Load latest station reading
+            </button>
+          </div>
+        </section>
+      </div>
+      <section class="comparison">
+        <h2>Algorithm comparison</h2>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Method</th>
+                <th>Distance (km)</th>
+                <th>Estimated time (min)</th>
+                <th title="Relative score from gridded PM₂.₅, estimated travel time, and road-class factor. It is not a measured dose.">
+                  Modeled exposure cost (relative units)
+                </th>
+                <th>Time overhead</th>
+                <th>Exposure reduction vs fastest</th>
+                <th>Compute (ms)</th>
+              </tr>
+            </thead>
+            <tbody id="comparisonBody">
+              <tr>
+                <td colspan="7">Compare routes to populate results.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <button id="downloadCsv" type="button">
+          Download comparison CSV
+        </button>
+        <p class="note">
+          Pareto label-setting retains nondominated travel-time and exposure
+          labels that can contribute to the source-destination frontier under
+          the budget. The CSV includes each feasible frontier path and its
+          ordered road-node sequence. A* uses a straight-line lower-bound
+          heuristic for the same fastest-time objective. Explicit no/private
+          access bans, mode-specific road classes, one-way streets, and
+          roundabouts are applied during routing; private service roads are
+          allowed only within 250 m of a selected endpoint for local access.
+          Road costs use a CREA 10 km PM₂.₅ background grid and relative OSM
+          road-class factors. OSM speed limits and mapped surfaces refine
+          estimated travel time where tagged; lane counts are sparse and are
+          not treated as measured traffic. This is not a road-level monitor or
+          personal inhaled dose, and no live traffic data are used.
+        </p>
+      </section>
+      <p class="foot">
+        Road data ©
+        <a
+          href="https://www.openstreetmap.org/copyright"
+          target="_blank"
+          rel="noreferrer"
+          >OpenStreetMap contributors</a
+        >, available under the ODbL. Road network extract covers Visakhapatnam
+        and nearby suburbs (83.10?83.40?E, 17.60?17.87?N), retrieved 26 Nov
+        2026. Background PM₂.₅ grid: CREA South Asia PM2.5 map: India, daily
+        September 2026 mean, 10 km native resolution, dataset DOI
+        <a
+          href="https://doi.org/10.5281/zenodo.23776532"
+          target="_blank"
+          rel="noreferrer"
+          >10.5281/zenodo.23776532</a
+        >
+        (CC BY 4.0). Road-class pollution adjustments are relative assumptions;
+        the grid is too coarse to resolve street-level variation. OSM lane,
+        speed-limit, and surface tags are incomplete; mapped speed limits and
+        surfaces refine travel-time estimates only where present. No citywide
+        road traffic counts or live traffic speeds are included.
+      </p>
+    </main>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="730" viewBox="0 0 1120 730">
+<rect width="100%" height="100%" fill="white"/>
+<text x="560.0" y="34" text-anchor="middle" font-family="Arial" font-size="22" font-weight="bold">Exposure reduction relative to fastest route</text>
+<text x="325.0" y="122" text-anchor="middle" font-family="Arial" font-size="17" font-weight="bold">Walking</text>
+<line x1="132" y1="342.0" x2="562" y2="342.0" stroke="#d9dee5" stroke-width="1"/>
+<text x="124" y="346.0" text-anchor="end" font-family="Arial" font-size="11" fill="#4b5563">0</text>
+<line x1="132" y1="294.2" x2="562" y2="294.2" stroke="#d9dee5" stroke-width="1"/>
+<text x="124" y="298.2" text-anchor="end" font-family="Arial" font-size="11" fill="#4b5563">6</text>
+<line x1="132" y1="246.5" x2="562" y2="246.5" stroke="#d9dee5" stroke-width="1"/>
+<text x="124" y="250.5" text-anchor="end" font-family="Arial" font-size="11" fill="#4b5563">12</text>
+<line x1="132" y1="198.7" x2="562" y2="198.7" stroke="#d9dee5" stroke-width="1"/>
+<text x="124" y="202.7" text-anchor="end" font-family="Arial" font-size="11" fill="#4b5563">18</text>
+<line x1="132" y1="151.0" x2="562" y2="151.0" stroke="#d9dee5" stroke-width="1"/>
+<text x="124" y="155.0" text-anchor="end" font-family="Arial" font-size="11" fill="#4b5563">24</text>
+<line x1="132" y1="143" x2="132" y2="342" stroke="#344054"/>
+<line x1="132" y1="342" x2="562" y2="342" stroke="#344054"/>
+<text x="167.8" y="361" text-anchor="middle" font-family="Arial" font-size="11">1</text>
+<text x="239.5" y="361" text-anchor="middle" font-family="Arial" font-size="11">2</text>
+<text x="311.2" y="361" text-anchor="middle" font-family="Arial" font-size="11">3</text>
+<text x="382.8" y="361" text-anchor="middle" font-family="Arial" font-size="11">4</text>
+<text x="454.5" y="361" text-anchor="middle" font-family="Arial" font-size="11">5</text>
+<text x="526.2" y="361" text-anchor="middle" font-family="Arial" font-size="11">6</text>
+<polyline points="167.8,179.0 239.5,254.0 311.2,172.1 382.8,198.4 454.5,240.4 526.2,220.3" fill="none" stroke="#2673a6" stroke-width="2.5"/>
+<circle cx="167.8" cy="179.0" r="4.5" fill="#2673a6"/>
+<title>Walking; pair 1: 20.4814</title>
+<circle cx="239.5" cy="254.0" r="4.5" fill="#2673a6"/>
+<title>Walking; pair 2: 11.0553</title>
+<circle cx="311.2" cy="172.1" r="4.5" fill="#2673a6"/>
+<title>Walking; pair 3: 21.3398</title>
+<circle cx="382.8" cy="198.4" r="4.5" fill="#2673a6"/>
+<title>Walking; pair 4: 18.0395</title>
+<circle cx="454.5" cy="240.4" r="4.5" fill="#2673a6"/>
+<title>Walking; pair 5: 12.7672</title>
+<circle cx="526.2" cy="220.3" r="4.5" fill="#2673a6"/>
+<title>Walking; pair 6: 15.2912</title>
+<polyline points="167.8,178.6 239.5,242.9 311.2,171.1 382.8,196.5 526.2,219.5" fill="none" stroke="#d66b28" stroke-width="2.5"/>
+<circle cx="167.8" cy="178.6" r="4.5" fill="#d66b28"/>
+<title>Walking; pair 1: 20.5277</title>
+<circle cx="239.5" cy="242.9" r="4.5" fill="#d66b28"/>
+<title>Walking; pair 2: 12.4505</title>
+<circle cx="311.2" cy="171.1" r="4.5" fill="#d66b28"/>
+<title>Walking; pair 3: 21.4746</title>
+<circle cx="382.8" cy="196.5" r="4.5" fill="#d66b28"/>
+<title>Walking; pair 4: 18.2843</title>
+<circle cx="526.2" cy="219.5" r="4.5" fill="#d66b28"/>
+<title>Walking; pair 6: 15.3865</title>
+<text transform="translate(84,247.5) rotate(-90)" text-anchor="middle" font-family="Arial" font-size="12">Reduction (%)</text>
+<text x="855.0" y="122" text-anchor="middle" font-family="Arial" font-size="17" font-weight="bold">Cycling</text>
+<line x1="662" y1="342.0" x2="1092" y2="342.0" stroke="#d9dee5" stroke-width="1"/>
+<text x="654" y="346.0" text-anchor="end" font-family="Arial" font-size="11" fill="#4b5563">0</text>
+<line x1="662" y1="294.2" x2="1092" y2="294.2" stroke="#d9dee5" stroke-width="1"/>
+<text x="654" y="298.2" text-anchor="end" font-family="Arial" font-size="11" fill="#4b5563">6</text>
+<line x1="662" y1="246.5" x2="1092" y2="246.5" stroke="#d9dee5" stroke-width="1"/>
+<text x="654" y="250.5" text-anchor="end" font-family="Arial" font-size="11" fill="#4b5563">12</text>
+<line x1="662" y1="198.7" x2="1092" y2="198.7" stroke="#d9dee5" stroke-width="1"/>
+<text x="654" y="202.7" text-anchor="end" font-family="Arial" font-size="11" fill="#4b5563">18</text>
+<line x1="662" y1="151.0" x2="1092" y2="151.0" stroke="#d9dee5" stroke-width="1"/>
+<text x="654" y="155.0" text-anchor="end" font-family="Arial" font-size="11" fill="#4b5563">24</text>
+<line x1="662" y1="143" x2="662" y2="342" stroke="#344054"/>
+<line x1="662" y1="342" x2="1092" y2="342" stroke="#344054"/>
+<text x="697.8" y="361" text-anchor="middle" font-family="Arial" font-size="11">1</text>
+<text x="769.5" y="361" text-anchor="middle" font-family="Arial" font-size="11">2</text>
+<text x="841.2" y="361" text-anchor="middle" font-family="Arial" font-size="11">3</text>
+<text x="912.8" y="361" text-anchor="middle" font-family="Arial" font-size="11">4</text>
+<text x="984.5" y="361" text-anchor="middle" font-family="Arial" font-size="11">5</text>
+<text x="1056.2" y="361" text-anchor="middle" font-family="Arial" font-size="11">6</text>
+<polyline points="697.8,319.7 769.5,290.4 841.2,298.1 912.8,327.8 984.5,237.7 1056.2,212.0" fill="none" stroke="#2673a6" stroke-width="2.5"/>
+<circle cx="697.8" cy="319.7" r="4.5" fill="#2673a6"/>
+<title>Cycling; pair 1: 2.79523</title>
+<circle cx="769.5" cy="290.4" r="4.5" fill="#2673a6"/>
+<title>Cycling; pair 2: 6.48839</title>
+<circle cx="841.2" cy="298.1" r="4.5" fill="#2673a6"/>
+<title>Cycling; pair 3: 5.51783</title>
+<circle cx="912.8" cy="327.8" r="4.5" fill="#2673a6"/>
+<title>Cycling; pair 4: 1.78474</title>
+<circle cx="984.5" cy="237.7" r="4.5" fill="#2673a6"/>
+<title>Cycling; pair 5: 13.101</title>
+<circle cx="1056.2" cy="212.0" r="4.5" fill="#2673a6"/>
+<title>Cycling; pair 6: 16.3296</title>
+<polyline points="697.8,314.8 769.5,287.6 841.2,299.4 912.8,321.5 984.5,230.5 1056.2,210.4" fill="none" stroke="#d66b28" stroke-width="2.5"/>
+<circle cx="697.8" cy="314.8" r="4.5" fill="#d66b28"/>
+<title>Cycling; pair 1: 3.42046</title>
+<circle cx="769.5" cy="287.6" r="4.5" fill="#d66b28"/>
+<title>Cycling; pair 2: 6.83347</title>
+<circle cx="841.2" cy="299.4" r="4.5" fill="#d66b28"/>
+<title>Cycling; pair 3: 5.34921</title>
+<circle cx="912.8" cy="321.5" r="4.5" fill="#d66b28"/>
+<title>Cycling; pair 4: 2.57625</title>
+<circle cx="984.5" cy="230.5" r="4.5" fill="#d66b28"/>
+<title>Cycling; pair 5: 14.0079</title>
+<circle cx="1056.2" cy="210.4" r="4.5" fill="#d66b28"/>
+<title>Cycling; pair 6: 16.5306</title>
+<text transform="translate(614,247.5) rotate(-90)" text-anchor="middle" font-family="Arial" font-size="12">Reduction (%)</text>
+<text x="325.0" y="442" text-anchor="middle" font-family="Arial" font-size="17" font-weight="bold">Bike</text>
+<line x1="132" y1="662.0" x2="562" y2="662.0" stroke="#d9dee5" stroke-width="1"/>
+<text x="124" y="666.0" text-anchor="end" font-family="Arial" font-size="11" fill="#4b5563">0</text>
+<line x1="132" y1="614.2" x2="562" y2="614.2" stroke="#d9dee5" stroke-width="1"/>
+<text x="124" y="618.2" text-anchor="end" font-family="Arial" font-size="11" fill="#4b5563">6</text>
+<line x1="132" y1="566.5" x2="562" y2="566.5" stroke="#d9dee5" stroke-width="1"/>
+<text x="124" y="570.5" text-anchor="end" font-family="Arial" font-size="11" fill="#4b5563">12</text>
+<line x1="132" y1="518.7" x2="562" y2="518.7" stroke="#d9dee5" stroke-width="1"/>
+<text x="124" y="522.7" text-anchor="end" font-family="Arial" font-size="11" fill="#4b5563">18</text>
+<line x1="132" y1="471.0" x2="562" y2="471.0" stroke="#d9dee5" stroke-width="1"/>
+<text x="124" y="475.0" text-anchor="end" font-family="Arial" font-size="11" fill="#4b5563">24</text>
+<line x1="132" y1="463" x2="132" y2="662" stroke="#344054"/>
+<line x1="132" y1="662" x2="562" y2="662" stroke="#344054"/>
+<text x="167.8" y="681" text-anchor="middle" font-family="Arial" font-size="11">1</text>
+<text x="239.5" y="681" text-anchor="middle" font-family="Arial" font-size="11">2</text>
+<text x="311.2" y="681" text-anchor="middle" font-family="Arial" font-size="11">3</text>
+<text x="382.8" y="681" text-anchor="middle" font-family="Arial" font-size="11">4</text>
+<text x="454.5" y="681" text-anchor="middle" font-family="Arial" font-size="11">5</text>
+<text x="526.2" y="681" text-anchor="middle" font-family="Arial" font-size="11">6</text>
+<polyline points="167.8,642.9 239.5,618.8 311.2,604.3 382.8,647.9 454.5,561.9 526.2,581.1" fill="none" stroke="#2673a6" stroke-width="2.5"/>
+<circle cx="167.8" cy="642.9" r="4.5" fill="#2673a6"/>
+<title>Bike; pair 1: 2.39695</title>
+<circle cx="239.5" cy="618.8" r="4.5" fill="#2673a6"/>
+<title>Bike; pair 2: 5.43166</title>
+<circle cx="311.2" cy="604.3" r="4.5" fill="#2673a6"/>
+<title>Bike; pair 3: 7.25463</title>
+<circle cx="382.8" cy="647.9" r="4.5" fill="#2673a6"/>
+<title>Bike; pair 4: 1.76897</title>
+<circle cx="454.5" cy="561.9" r="4.5" fill="#2673a6"/>
+<title>Bike; pair 5: 12.5753</title>
+<circle cx="526.2" cy="581.1" r="4.5" fill="#2673a6"/>
+<title>Bike; pair 6: 10.1601</title>
+<polyline points="167.8,636.3 239.5,616.7 311.2,608.6 382.8,642.7 454.5,563.1 526.2,586.8" fill="none" stroke="#d66b28" stroke-width="2.5"/>
+<circle cx="167.8" cy="636.3" r="4.5" fill="#d66b28"/>
+<title>Bike; pair 1: 3.22976</title>
+<circle cx="239.5" cy="616.7" r="4.5" fill="#d66b28"/>
+<title>Bike; pair 2: 5.68756</title>
+<circle cx="311.2" cy="608.6" r="4.5" fill="#d66b28"/>
+<title>Bike; pair 3: 6.70503</title>
+<circle cx="382.8" cy="642.7" r="4.5" fill="#d66b28"/>
+<title>Bike; pair 4: 2.42887</title>
+<circle cx="454.5" cy="563.1" r="4.5" fill="#d66b28"/>
+<title>Bike; pair 5: 12.4295</title>
+<circle cx="526.2" cy="586.8" r="4.5" fill="#d66b28"/>
+<title>Bike; pair 6: 9.44096</title>
+<text transform="translate(84,567.5) rotate(-90)" text-anchor="middle" font-family="Arial" font-size="12">Reduction (%)</text>
+<text x="855.0" y="442" text-anchor="middle" font-family="Arial" font-size="17" font-weight="bold">Car</text>
+<line x1="662" y1="662.0" x2="1092" y2="662.0" stroke="#d9dee5" stroke-width="1"/>
+<text x="654" y="666.0" text-anchor="end" font-family="Arial" font-size="11" fill="#4b5563">0</text>
+<line x1="662" y1="614.2" x2="1092" y2="614.2" stroke="#d9dee5" stroke-width="1"/>
+<text x="654" y="618.2" text-anchor="end" font-family="Arial" font-size="11" fill="#4b5563">6</text>
+<line x1="662" y1="566.5" x2="1092" y2="566.5" stroke="#d9dee5" stroke-width="1"/>
+<text x="654" y="570.5" text-anchor="end" font-family="Arial" font-size="11" fill="#4b5563">12</text>
+<line x1="662" y1="518.7" x2="1092" y2="518.7" stroke="#d9dee5" stroke-width="1"/>
+<text x="654" y="522.7" text-anchor="end" font-family="Arial" font-size="11" fill="#4b5563">18</text>
+<line x1="662" y1="471.0" x2="1092" y2="471.0" stroke="#d9dee5" stroke-width="1"/>
+<text x="654" y="475.0" text-anchor="end" font-family="Arial" font-size="11" fill="#4b5563">24</text>
+<line x1="662" y1="463" x2="662" y2="662" stroke="#344054"/>
+<line x1="662" y1="662" x2="1092" y2="662" stroke="#344054"/>
+<text x="697.8" y="681" text-anchor="middle" font-family="Arial" font-size="11">1</text>
+<text x="769.5" y="681" text-anchor="middle" font-family="Arial" font-size="11">2</text>
+<text x="841.2" y="681" text-anchor="middle" font-family="Arial" font-size="11">3</text>
+<text x="912.8" y="681" text-anchor="middle" font-family="Arial" font-size="11">4</text>
+<text x="984.5" y="681" text-anchor="middle" font-family="Arial" font-size="11">5</text>
+<text x="1056.2" y="681" text-anchor="middle" font-family="Arial" font-size="11">6</text>
+<polyline points="697.8,642.9 769.5,618.8 841.2,610.3 912.8,647.9 984.5,563.0 1056.2,581.1" fill="none" stroke="#2673a6" stroke-width="2.5"/>
+<circle cx="697.8" cy="642.9" r="4.5" fill="#2673a6"/>
+<title>Car; pair 1: 2.39695</title>
+<circle cx="769.5" cy="618.8" r="4.5" fill="#2673a6"/>
+<title>Car; pair 2: 5.43166</title>
+<circle cx="841.2" cy="610.3" r="4.5" fill="#2673a6"/>
+<title>Car; pair 3: 6.49161</title>
+<circle cx="912.8" cy="647.9" r="4.5" fill="#2673a6"/>
+<title>Car; pair 4: 1.76897</title>
+<circle cx="984.5" cy="563.0" r="4.5" fill="#2673a6"/>
+<title>Car; pair 5: 12.4423</title>
+<circle cx="1056.2" cy="581.1" r="4.5" fill="#2673a6"/>
+<title>Car; pair 6: 10.1601</title>
+<polyline points="697.8,634.9 769.5,616.7 841.2,607.5 912.8,642.7 984.5,564.1 1056.2,583.7" fill="none" stroke="#d66b28" stroke-width="2.5"/>
+<circle cx="697.8" cy="634.9" r="4.5" fill="#d66b28"/>
+<title>Car; pair 1: 3.40138</title>
+<circle cx="769.5" cy="616.7" r="4.5" fill="#d66b28"/>
+<title>Car; pair 2: 5.68756</title>
+<circle cx="841.2" cy="607.5" r="4.5" fill="#d66b28"/>
+<title>Car; pair 3: 6.84605</title>
+<circle cx="912.8" cy="642.7" r="4.5" fill="#d66b28"/>
+<title>Car; pair 4: 2.42887</title>
+<circle cx="984.5" cy="564.1" r="4.5" fill="#d66b28"/>
+<title>Car; pair 5: 12.2963</title>
+<circle cx="1056.2" cy="583.7" r="4.5" fill="#d66b28"/>
+<title>Car; pair 6: 9.83932</title>
+<text transform="translate(614,567.5) rotate(-90)" text-anchor="middle" font-family="Arial" font-size="12">Reduction (%)</text>
+<line x1="380" y1="700" x2="408" y2="700" stroke="#2673a6" stroke-width="3"/>
+<text x="416" y="705" font-family="Arial" font-size="13">Weighted Dijkstra</text>
+<line x1="630" y1="700" x2="658" y2="700" stroke="#d66b28" stroke-width="3"/>
+<text x="666" y="705" font-family="Arial" font-size="13">Pareto label-setting</text>
+</svg>

@@ -1,0 +1,367 @@
+:root {
+        font-family:
+          Inter,
+          Segoe UI,
+          Arial,
+          sans-serif;
+        color: #172b28;
+        background: #f3f6f2;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+      }
+      .top {
+        padding: 20px 5vw;
+        background: #123b35;
+        color: white;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .brand {
+        font-weight: 800;
+        font-size: 20px;
+      }
+      .tag {
+        font-size: 12px;
+        opacity: 0.78;
+      }
+      .wrap {
+        width: min(92vw, 1600px);
+        margin: 28px auto;
+        padding: 0;
+      }
+      .intro h1 {
+        font-size: 30px;
+        margin: 0 0 6px;
+      }
+      .intro p {
+        margin: 0;
+        color: #63716d;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: minmax(300px, 0.3fr) minmax(0, 0.7fr);
+        gap: 18px;
+        margin-top: 22px;
+      }
+      .grid > * {
+        min-width: 0;
+      }
+      .panel,
+      .mapbox {
+        background: white;
+        border: 1px solid #e0e8e2;
+        border-radius: 16px;
+        box-shadow: 0 4px 18px #183a3210;
+      }
+      .panel {
+        padding: 20px;
+      }
+      .panel h2 {
+        font-size: 16px;
+        margin: 0 0 16px;
+      }
+      .field {
+        margin: 14px 0;
+      }
+      .field label {
+        display: block;
+        font-size: 12px;
+        font-weight: 700;
+        margin-bottom: 6px;
+        color: #52635e;
+      }
+      select,
+      input {
+        width: 100%;
+        padding: 11px;
+        border: 1px solid #cbd8d0;
+        border-radius: 9px;
+        background: #fff;
+        font-size: 14px;
+        color: #1d342e;
+      }
+      button {
+        width: 100%;
+        border: 0;
+        border-radius: 9px;
+        padding: 12px;
+        background: #16745f;
+        color: #fff;
+        font-weight: 700;
+        font-size: 14px;
+        cursor: pointer;
+        margin-top: 8px;
+      }
+      button:hover {
+        background: #105c4b;
+      }
+      button:disabled {
+        opacity: 0.7;
+        cursor: wait;
+      }
+      .note {
+        font-size: 11px;
+        line-height: 1.5;
+        color: #6c7b76;
+        margin-top: 14px;
+      }
+      .mapbox {
+        overflow: hidden;
+        min-height: 430px;
+        position: relative;
+        background: #eaf0e8;
+      }
+      .maphead {
+        display: flex;
+        justify-content: space-between;
+        padding: 14px 18px;
+        background: #fff;
+        border-bottom: 1px solid #e4eae5;
+        font-size: 13px;
+        font-weight: 700;
+      }
+      .map {
+        width: 100%;
+        height: 450px;
+        display: block;
+      }
+      .road {
+        fill: none;
+        stroke: #bbc8bd;
+        stroke-width: 11;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .minor {
+        fill: none;
+        stroke: #d2dbd2;
+        stroke-width: 5;
+        stroke-linecap: round;
+      }
+      .route {
+        fill: none;
+        stroke-width: 7;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        opacity: 0.95;
+      }
+      .fast {
+        stroke: #ea8a42;
+      }
+      .clean {
+        stroke: #147860;
+      }
+      .place {
+        font-size: 12px;
+        fill: #274039;
+        font-weight: 700;
+      }
+      .pin {
+        fill: #fff;
+        stroke: #183d35;
+        stroke-width: 4;
+      }
+      .legend {
+        display: flex;
+        gap: 18px;
+        padding: 11px 18px;
+        background: white;
+        font-size: 12px;
+        color: #52635e;
+      }
+      .dot {
+        display: inline-block;
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        margin-right: 6px;
+      }
+      .results {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+        margin-top: 18px;
+      }
+      .metric {
+        background: #fff;
+        border: 1px solid #e0e8e2;
+        border-radius: 13px;
+        padding: 15px;
+      }
+      .metric small {
+        display: block;
+        color: #687771;
+        font-size: 11px;
+      }
+      .metric strong {
+        display: block;
+        font-size: 20px;
+        margin-top: 6px;
+      }
+      .status {
+        margin-top: 13px;
+        padding: 12px;
+        border-radius: 10px;
+        background: #e9f4ef;
+        color: #185b48;
+        font-size: 13px;
+      }
+      .foot {
+        font-size: 11px;
+        color: #75827e;
+        margin: 18px 2px;
+      }
+      @media (max-width: 760px) {
+        .grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+        .wrap {
+          width: 94vw;
+        }
+        .mapbox {
+          min-height: 360px;
+        }
+        .map {
+          height: 320px;
+        }
+        #leafletMap {
+          height: 320px;
+        }
+        .results {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+      /* Keep coincident routes visible: orange fastest route is dashed over green recommendation. */
+      .fast {
+        stroke-dasharray: 10 7;
+      }
+      .clean {
+        stroke-width: 5;
+        stroke-dasharray: none;
+      } /* Keep coincident routes visible: orange fastest route is dashed over green recommendation. */
+      .fast {
+        stroke-dasharray: 10 7;
+      }
+      .clean {
+        stroke-width: 5;
+        stroke-dasharray: none;
+      }
+
+#leafletMap {
+        width: 100%;
+        height: 450px;
+        z-index: 0;
+      }
+
+.field {
+        position: relative;
+      }
+      .place-suggestions {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 100%;
+        z-index: 1000;
+        background: #fff;
+        border: 1px solid #cbd8d0;
+        border-radius: 8px;
+        box-shadow: 0 8px 20px #183a3220;
+        max-height: 220px;
+        overflow: auto;
+      }
+      .place-option {
+        display: block;
+        width: 100%;
+        margin: 0;
+        border-radius: 0;
+        background: white;
+        color: #243b35;
+        text-align: left;
+        font-size: 12px;
+        font-weight: 400;
+      }
+      .place-option:hover {
+        background: #eaf4ef;
+        color: #123b35;
+      }
+      .place-suggestions[hidden] {
+        display: none;
+      }
+
+.comparison {
+        margin-top: 14px;
+        background: white;
+        border: 1px solid #e0e8e2;
+        border-radius: 13px;
+        padding: 15px;
+      }
+      .comparison h2 {
+        font-size: 15px;
+        margin: 0 0 10px;
+      }
+      .table-scroll {
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+        overflow-x: hidden;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        table-layout: fixed;
+        font-size: 12px;
+      }
+      th,
+      td {
+        padding: 8px 7px;
+        border-bottom: 1px solid #e7ede8;
+        text-align: left;
+        white-space: normal;
+        overflow-wrap: anywhere;
+        vertical-align: top;
+      }
+      th:nth-child(1),
+      td:nth-child(1) { width: 22%; }
+      th:nth-child(2),
+      td:nth-child(2) { width: 10%; }
+      th:nth-child(3),
+      td:nth-child(3) { width: 13%; }
+      th:nth-child(4),
+      td:nth-child(4) { width: 20%; }
+      th:nth-child(5),
+      td:nth-child(5) { width: 11%; }
+      th:nth-child(6),
+      td:nth-child(6) { width: 15%; }
+      th:nth-child(7),
+      td:nth-child(7) { width: 9%; }
+      th {
+        color: #52635e;
+      }
+      #downloadCsv {
+        max-width: 240px;
+      }
+      .comparison .note {
+        margin-bottom: 0;
+      }
+      @media (max-width: 760px) {
+        .table-scroll {
+          overflow-x: auto;
+        }
+        table {
+          min-width: 760px;
+        }
+      }
+
+.legend-dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; }
+.fast-dot { background: #ea8a42; }
+.clean-dot { background: #147860; }
+.pareto-dot { background: #8064a2; }
+.air-quality-card { margin-top: 12px; }
+.reading-value { font-size: 16px; }
+.air-quality-label { display: block; margin-top: 14px; }
+

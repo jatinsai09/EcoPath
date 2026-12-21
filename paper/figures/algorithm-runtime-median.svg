@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="365" viewBox="0 0 900 365">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450.0" y="34" text-anchor="middle" font-family="Arial" font-size="22" font-weight="bold">Median runtime across 24 pair–mode runs</text>
+<text x="228" y="90" text-anchor="end" font-family="Arial" font-size="13">Fastest Dijkstra</text>
+<rect x="240" y="72" width="35.3" height="28" fill="#2673a6"/>
+<text x="283.3" y="91" font-family="Arial" font-size="12">123.8 ms</text>
+<text x="228" y="151" text-anchor="end" font-family="Arial" font-size="13">A*</text>
+<rect x="240" y="133" width="18.0" height="28" fill="#48a078"/>
+<text x="266.0" y="152" font-family="Arial" font-size="12">63.2 ms</text>
+<text x="228" y="212" text-anchor="end" font-family="Arial" font-size="13">Weighted Dijkstra</text>
+<rect x="240" y="194" width="43.2" height="28" fill="#d18b2c"/>
+<text x="291.2" y="213" font-family="Arial" font-size="12">151.4 ms</text>
+<text x="228" y="273" text-anchor="end" font-family="Arial" font-size="13">Pareto search</text>
+<rect x="240" y="255" width="534.8" height="28" fill="#d66b28"/>
+<text x="782.8" y="274" font-family="Arial" font-size="12">1876.2 ms</text>
+<text x="550" y="330" text-anchor="middle" font-family="Arial" font-size="12">Median elapsed compute time (ms)</text>
+</svg>

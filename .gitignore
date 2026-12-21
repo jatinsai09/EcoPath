@@ -1,0 +1,10 @@
+.env
+node_modules/
+datasets/*.nc
+datasets/*.osm.gz
+datasets/*.zip
+datasets/*.tif
+datasets/*.gpkg
+__pycache__/
+
+.github/modernize/

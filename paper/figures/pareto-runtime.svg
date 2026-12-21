@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="730" viewBox="0 0 1120 730">
+<rect width="100%" height="100%" fill="white"/>
+<text x="560.0" y="34" text-anchor="middle" font-family="Arial" font-size="22" font-weight="bold">Pareto search compute time</text>
+<text x="325.0" y="122" text-anchor="middle" font-family="Arial" font-size="17" font-weight="bold">Walking</text>
+<line x1="132" y1="334.2" x2="562" y2="334.2" stroke="#d9dee5" stroke-width="1"/>
+<text x="124" y="338.2" text-anchor="end" font-family="Arial" font-size="11" fill="#4b5563">1000</text>
+<line x1="132" y1="143" x2="132" y2="342" stroke="#344054"/>
+<line x1="132" y1="342" x2="562" y2="342" stroke="#344054"/>
+<text x="167.8" y="361" text-anchor="middle" font-family="Arial" font-size="11">1</text>
+<text x="239.5" y="361" text-anchor="middle" font-family="Arial" font-size="11">2</text>
+<text x="311.2" y="361" text-anchor="middle" font-family="Arial" font-size="11">3</text>
+<text x="382.8" y="361" text-anchor="middle" font-family="Arial" font-size="11">4</text>
+<text x="454.5" y="361" text-anchor="middle" font-family="Arial" font-size="11">5</text>
+<text x="526.2" y="361" text-anchor="middle" font-family="Arial" font-size="11">6</text>
+<polyline points="167.8,191.1 239.5,182.8 311.2,198.3 382.8,271.7 454.5,268.8 526.2,290.6" fill="none" stroke="#2673a6" stroke-width="2.5"/>
+<circle cx="167.8" cy="191.1" r="4.5" fill="#2673a6"/>
+<title>Walking; pair 1: 2229.4</title>
+<circle cx="239.5" cy="182.8" r="4.5" fill="#2673a6"/>
+<title>Walking; pair 2: 2335.4</title>
+<circle cx="311.2" cy="198.3" r="4.5" fill="#2673a6"/>
+<title>Walking; pair 3: 2141.8</title>
+<circle cx="382.8" cy="271.7" r="4.5" fill="#2673a6"/>
+<title>Walking; pair 4: 1419.8</title>
+<circle cx="454.5" cy="268.8" r="4.5" fill="#2673a6"/>
+<title>Walking; pair 5: 1442.4</title>
+<circle cx="526.2" cy="290.6" r="4.5" fill="#2673a6"/>
+<title>Walking; pair 6: 1276.6</title>
+<text transform="translate(84,247.5) rotate(-90)" text-anchor="middle" font-family="Arial" font-size="12">Compute time (ms, log scale)</text>
+<text x="855.0" y="122" text-anchor="middle" font-family="Arial" font-size="17" font-weight="bold">Cycling</text>
+<line x1="662" y1="339.7" x2="1092" y2="339.7" stroke="#d9dee5" stroke-width="1"/>
+<text x="654" y="343.7" text-anchor="end" font-family="Arial" font-size="11" fill="#4b5563">1000</text>
+<line x1="662" y1="143" x2="662" y2="342" stroke="#344054"/>
+<line x1="662" y1="342" x2="1092" y2="342" stroke="#344054"/>
+<text x="697.8" y="361" text-anchor="middle" font-family="Arial" font-size="11">1</text>
+<text x="769.5" y="361" text-anchor="middle" font-family="Arial" font-size="11">2</text>
+<text x="841.2" y="361" text-anchor="middle" font-family="Arial" font-size="11">3</text>
+<text x="912.8" y="361" text-anchor="middle" font-family="Arial" font-size="11">4</text>
+<text x="984.5" y="361" text-anchor="middle" font-family="Arial" font-size="11">5</text>
+<text x="1056.2" y="361" text-anchor="middle" font-family="Arial" font-size="11">6</text>
+<polyline points="697.8,224.1 769.5,229.9 841.2,163.7 912.8,306.7 984.5,301.2 1056.2,315.3" fill="none" stroke="#2673a6" stroke-width="2.5"/>
+<circle cx="697.8" cy="224.1" r="4.5" fill="#2673a6"/>
+<title>Cycling; pair 1: 3479.4</title>
+<circle cx="769.5" cy="229.9" r="4.5" fill="#2673a6"/>
+<title>Cycling; pair 2: 3270.4</title>
+<circle cx="841.2" cy="163.7" r="4.5" fill="#2673a6"/>
+<title>Cycling; pair 3: 6679.5</title>
+<circle cx="912.8" cy="306.7" r="4.5" fill="#2673a6"/>
+<title>Cycling; pair 4: 1427.3</title>
+<circle cx="984.5" cy="301.2" r="4.5" fill="#2673a6"/>
+<title>Cycling; pair 5: 1515.6</title>
+<circle cx="1056.2" cy="315.3" r="4.5" fill="#2673a6"/>
+<title>Cycling; pair 6: 1300.5</title>
+<text transform="translate(614,247.5) rotate(-90)" text-anchor="middle" font-family="Arial" font-size="12">Compute time (ms, log scale)</text>
+<text x="325.0" y="442" text-anchor="middle" font-family="Arial" font-size="17" font-weight="bold">Bike</text>
+<line x1="132" y1="644.0" x2="562" y2="644.0" stroke="#d9dee5" stroke-width="1"/>
+<text x="124" y="648.0" text-anchor="end" font-family="Arial" font-size="11" fill="#4b5563">1000</text>
+<line x1="132" y1="463" x2="132" y2="662" stroke="#344054"/>
+<line x1="132" y1="662" x2="562" y2="662" stroke="#344054"/>
+<text x="167.8" y="681" text-anchor="middle" font-family="Arial" font-size="11">1</text>
+<text x="239.5" y="681" text-anchor="middle" font-family="Arial" font-size="11">2</text>
+<text x="311.2" y="681" text-anchor="middle" font-family="Arial" font-size="11">3</text>
+<text x="382.8" y="681" text-anchor="middle" font-family="Arial" font-size="11">4</text>
+<text x="454.5" y="681" text-anchor="middle" font-family="Arial" font-size="11">5</text>
+<text x="526.2" y="681" text-anchor="middle" font-family="Arial" font-size="11">6</text>
+<polyline points="167.8,490.4 239.5,517.2 311.2,500.1 382.8,602.8 454.5,606.7 526.2,626.6" fill="none" stroke="#2673a6" stroke-width="2.5"/>
+<circle cx="167.8" cy="490.4" r="4.5" fill="#2673a6"/>
+<title>Bike; pair 1: 3489.6</title>
+<circle cx="239.5" cy="517.2" r="4.5" fill="#2673a6"/>
+<title>Bike; pair 2: 2805.5</title>
+<circle cx="311.2" cy="500.1" r="4.5" fill="#2673a6"/>
+<title>Bike; pair 3: 3224.9</title>
+<circle cx="382.8" cy="602.8" r="4.5" fill="#2673a6"/>
+<title>Bike; pair 4: 1398.8</title>
+<circle cx="454.5" cy="606.7" r="4.5" fill="#2673a6"/>
+<title>Bike; pair 5: 1354.5</title>
+<circle cx="526.2" cy="626.6" r="4.5" fill="#2673a6"/>
+<title>Bike; pair 6: 1151.6</title>
+<text transform="translate(84,567.5) rotate(-90)" text-anchor="middle" font-family="Arial" font-size="12">Compute time (ms, log scale)</text>
+<text x="855.0" y="442" text-anchor="middle" font-family="Arial" font-size="17" font-weight="bold">Car</text>
+<line x1="662" y1="657.9" x2="1092" y2="657.9" stroke="#d9dee5" stroke-width="1"/>
+<text x="654" y="661.9" text-anchor="end" font-family="Arial" font-size="11" fill="#4b5563">1000</text>
+<line x1="662" y1="463" x2="662" y2="662" stroke="#344054"/>
+<line x1="662" y1="662" x2="1092" y2="662" stroke="#344054"/>
+<text x="697.8" y="681" text-anchor="middle" font-family="Arial" font-size="11">1</text>
+<text x="769.5" y="681" text-anchor="middle" font-family="Arial" font-size="11">2</text>
+<text x="841.2" y="681" text-anchor="middle" font-family="Arial" font-size="11">3</text>
+<text x="912.8" y="681" text-anchor="middle" font-family="Arial" font-size="11">4</text>
+<text x="984.5" y="681" text-anchor="middle" font-family="Arial" font-size="11">5</text>
+<text x="1056.2" y="681" text-anchor="middle" font-family="Arial" font-size="11">6</text>
+<polyline points="697.8,490.9 769.5,538.6 841.2,537.4 912.8,624.2 984.5,626.0 1056.2,598.2" fill="none" stroke="#2673a6" stroke-width="2.5"/>
+<circle cx="697.8" cy="490.9" r="4.5" fill="#2673a6"/>
+<title>Car; pair 1: 3790.9</title>
+<circle cx="769.5" cy="538.6" r="4.5" fill="#2673a6"/>
+<title>Car; pair 2: 2590.5</title>
+<circle cx="841.2" cy="537.4" r="4.5" fill="#2673a6"/>
+<title>Car; pair 3: 2616.3</title>
+<circle cx="912.8" cy="624.2" r="4.5" fill="#2673a6"/>
+<title>Car; pair 4: 1308.5</title>
+<circle cx="984.5" cy="626.0" r="4.5" fill="#2673a6"/>
+<title>Car; pair 5: 1290</title>
+<circle cx="1056.2" cy="598.2" r="4.5" fill="#2673a6"/>
+<title>Car; pair 6: 1610.7</title>
+<text transform="translate(614,567.5) rotate(-90)" text-anchor="middle" font-family="Arial" font-size="12">Compute time (ms, log scale)</text>
+<line x1="380" y1="700" x2="408" y2="700" stroke="#2673a6" stroke-width="3"/>
+<text x="416" y="705" font-family="Arial" font-size="13">Pareto runtime</text>
+</svg>

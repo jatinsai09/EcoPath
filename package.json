@@ -1,0 +1,12 @@
+{
+  "name": "ecopath",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Air pollution aware route planning research prototype",
+  "scripts": {
+    "start": "node server.js",
+    "health": "node -e \"fetch('http://localhost:3000/api/health').then(async r=>{console.log(await r.text());if(!r.ok)process.exitCode=1}).catch(e=>{console.error(e.message);process.exitCode=1})\"",
+    "check:routes": "node evaluation/verify-route.cjs",
+    "check:modes": "node evaluation/verify-mode-routes.cjs"
+  }
+}

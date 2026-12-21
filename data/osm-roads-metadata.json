@@ -1,0 +1,23 @@
+{
+  "source": "OpenStreetMap contributors via BBBike custom extract",
+  "downloadUrl": "https://download2.bbbike.org/osm/extract/planet_83.100,17.600_83.400,17.870.osm.gz",
+  "retrievedDate": "2026-11-26",
+  "format": "OSM XML gzip converted to way geometries",
+  "license": "Open Database License (ODbL)",
+  "licenseUrl": "https://www.openstreetmap.org/copyright",
+  "requestedBounds": {
+    "west": 83.1,
+    "south": 17.6,
+    "east": 83.4,
+    "north": 17.87
+  },
+  "roadWays": 28857,
+  "referencedNodes": 170227,
+  "graphBounds": {
+    "south": 17.575564,
+    "west": 82.9743266,
+    "north": 17.943763,
+    "east": 83.4124933
+  },
+  "notes": "Complete OSM way geometry can extend beyond requested extraction bounds. Geocoding and initial map view are restricted to the requested Visakhapatnam area."
+}

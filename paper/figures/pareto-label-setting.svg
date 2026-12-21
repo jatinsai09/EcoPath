@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980" role="img" aria-labelledby="title desc">
+  <title id="title">EcoPath Pareto label-setting route selection</title>
+  <desc id="desc">Diagram showing how EcoPath assigns travel time and modeled PM2.5-related cost to road edges, maintains nondominated labels at each node, prunes routes that cannot meet the time budget, and selects the lowest-cost distinct feasible route. The reported bike example has a 45-minute budget and a selected route of 31.7 minutes with 14.1 percent modeled-cost reduction.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#91A4B4"/></marker>
+    <marker id="arrowTeal" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#16816F"/></marker>
+    <style>
+      .title{font:700 38px Arial,Helvetica,sans-serif;fill:#18324B}
+      .subtitle{font:400 18px Arial,Helvetica,sans-serif;fill:#597184}
+      .step{font:700 21px Arial,Helvetica,sans-serif;fill:#18324B}
+      .body{font:400 17px Arial,Helvetica,sans-serif;fill:#354F63}
+      .small{font:400 15px Arial,Helvetica,sans-serif;fill:#587184}
+      .mono{font:600 17px 'Courier New',monospace;fill:#18324B}
+      .pill{font:700 14px Arial,Helvetica,sans-serif;fill:#fff;letter-spacing:.5px}
+      .metric{font:700 24px Arial,Helvetica,sans-serif;fill:#18324B}
+      .metricLabel{font:400 13px Arial,Helvetica,sans-serif;fill:#657C8D;letter-spacing:.6px}
+      .axis{font:400 13px Arial,Helvetica,sans-serif;fill:#61798B}
+    </style>
+  </defs>
+  <rect width="1600" height="980" fill="#F5F8FA"/>
+  <text x="56" y="68" class="title">Pareto label-setting for time-budgeted route planning</text>
+  <text x="57" y="103" class="subtitle">EcoPath keeps useful time–cost alternatives, then selects a low-cost route that fits the traveler’s budget.</text>
+
+  <!-- flow arrows -->
+  <path d="M376 475 H408" stroke="#91A4B4" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M974 475 H1006" stroke="#91A4B4" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Panel 1 -->
+  <rect x="48" y="145" width="328" height="650" rx="22" fill="#FFFFFF" stroke="#DCE6EC" stroke-width="2"/>
+  <rect x="72" y="169" width="96" height="27" rx="13" fill="#18324B"/>
+  <text x="120" y="188" text-anchor="middle" class="pill">INPUT</text>
+  <text x="72" y="234" class="step">1. Model the road graph</text>
+  <text x="72" y="275" class="body">Each allowed road edge stores:</text>
+  <rect x="72" y="296" width="276" height="104" rx="14" fill="#EEF4F7"/>
+  <text x="91" y="329" class="mono">e = (u, v, tₑ, xₑ)</text>
+  <text x="91" y="359" class="small">u, v: connected road nodes</text>
+  <text x="91" y="382" class="small">tₑ: estimated segment time</text>
+  <text x="72" y="446" class="body">Time objective</text>
+  <text x="72" y="475" class="mono">tₑ = 60 × dₑ / vₑ,ₘ</text>
+  <text x="72" y="527" class="body">Modeled route-cost objective</text>
+  <text x="72" y="556" class="mono">xₑ = Cₑ × tₑ × rₑ</text>
+  <text x="72" y="590" class="small">Cₑ: nearest CREA PM₂.₅ grid value</text>
+  <text x="72" y="614" class="small">rₑ: relative OSM road-class factor</text>
+  <line x1="72" y1="649" x2="348" y2="649" stroke="#E3EBF0" stroke-width="2"/>
+  <text x="72" y="684" class="body">Route totals are additive:</text>
+  <text x="72" y="714" class="mono">T(P) = Σ tₑ</text>
+  <text x="72" y="744" class="mono">X(P) = Σ xₑ</text>
+
+  <!-- Panel 2 -->
+  <rect x="410" y="145" width="564" height="650" rx="22" fill="#FFFFFF" stroke="#DCE6EC" stroke-width="2"/>
+  <rect x="434" y="169" width="108" height="27" rx="13" fill="#16816F"/>
+  <text x="488" y="188" text-anchor="middle" class="pill">SEARCH</text>
+  <text x="434" y="234" class="step">2. Maintain labels at each node</text>
+  <text x="434" y="274" class="body">A label records time, cost, and its path predecessor.</text>
+  <rect x="434" y="294" width="516" height="57" rx="12" fill="#EAF5F2" stroke="#C5E5DC"/>
+  <text x="454" y="330" class="mono">L(v) = (T, X, predecessor)</text>
+
+  <!-- label cards -->
+  <text x="434" y="389" class="small">At the same node, compare candidate labels:</text>
+  <rect x="434" y="408" width="148" height="76" rx="12" fill="#FFF4E9" stroke="#F0C89E" stroke-width="2"/>
+  <circle cx="455" cy="430" r="7" fill="#E8873A"/>
+  <text x="472" y="435" class="small">Fast path</text>
+  <text x="450" y="466" class="mono">(26.2, 1250)</text>
+  <rect x="600" y="408" width="156" height="76" rx="12" fill="#F1EDF8" stroke="#D7CBEA" stroke-width="2"/>
+  <circle cx="621" cy="430" r="7" fill="#8063A8"/>
+  <text x="638" y="435" class="small">Weighted</text>
+  <text x="616" y="466" class="mono">(29.2, 1083.8)</text>
+  <rect x="774" y="408" width="176" height="76" rx="12" fill="#EAF5F2" stroke="#91CDBD" stroke-width="2"/>
+  <circle cx="795" cy="430" r="7" fill="#16816F"/>
+  <text x="812" y="435" class="small">Pareto choice</text>
+  <text x="790" y="466" class="mono">(31.7, 1073.9)</text>
+
+  <text x="434" y="526" class="step" style="font-size:18px">Dominance rule</text>
+  <rect x="434" y="543" width="516" height="88" rx="12" fill="#F5F8FA"/>
+  <text x="454" y="574" class="body">Discard a label if another is no slower and</text>
+  <text x="454" y="600" class="body">no more costly. Keep labels that add a new</text>
+  <text x="454" y="624" class="body">time–cost trade-off to the frontier.</text>
+
+  <text x="434" y="671" class="step" style="font-size:18px">Search efficiently</text>
+  <text x="434" y="703" class="small">Use destination lower bounds to prune paths that</text>
+  <text x="434" y="726" class="small">cannot fit the budget or improve a known route.</text>
+  <text x="434" y="762" class="small">Walking search cap: 20,000 expanded labels.</text>
+
+  <!-- Panel 3 -->
+  <rect x="1008" y="145" width="544" height="650" rx="22" fill="#FFFFFF" stroke="#DCE6EC" stroke-width="2"/>
+  <rect x="1032" y="169" width="120" height="27" rx="13" fill="#D47B31"/>
+  <text x="1092" y="188" text-anchor="middle" class="pill">SELECTION</text>
+  <text x="1032" y="234" class="step">3. Select within the time budget</text>
+  <text x="1032" y="269" class="small">Reported bike case · budget B = 45 min</text>
+
+  <!-- plot -->
+  <rect x="1055" y="296" width="448" height="292" rx="10" fill="#FBFCFD" stroke="#E2EAF0"/>
+  <line x1="1110" y1="545" x2="1467" y2="545" stroke="#9DB0BD" stroke-width="2"/>
+  <line x1="1110" y1="545" x2="1110" y2="326" stroke="#9DB0BD" stroke-width="2"/>
+  <line x1="1110" y1="355" x2="1467" y2="355" stroke="#E8EEF2" stroke-width="1"/>
+  <line x1="1110" y1="450" x2="1467" y2="450" stroke="#E8EEF2" stroke-width="1"/>
+  <line x1="1467" y1="326" x2="1467" y2="545" stroke="#D47B31" stroke-width="2" stroke-dasharray="7 6"/>
+  <text x="1467" y="318" text-anchor="middle" class="small" style="fill:#B45E1E">45 min budget</text>
+  <text x="1104" y="550" text-anchor="end" class="axis">1000</text>
+  <text x="1104" y="455" text-anchor="end" class="axis">1125</text>
+  <text x="1104" y="360" text-anchor="end" class="axis">1250</text>
+  <text x="1110" y="566" text-anchor="middle" class="axis">24</text>
+  <text x="1249" y="566" text-anchor="middle" class="axis">32</text>
+  <text x="1386" y="566" text-anchor="middle" class="axis">40</text>
+  <text x="1467" y="566" text-anchor="middle" class="axis">45</text>
+  <text x="1288" y="582" text-anchor="middle" class="axis">Estimated time (min)</text>
+  <text x="1071" y="437" transform="rotate(-90 1071 437)" text-anchor="middle" class="axis">Modeled cost (relative units)</text>
+  <polyline points="1148,355 1199,481 1242,489" fill="none" stroke="#16816F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1148" cy="355" r="8" fill="#E8873A" stroke="#fff" stroke-width="3"/>
+  <circle cx="1199" cy="481" r="8" fill="#8063A8" stroke="#fff" stroke-width="3"/>
+  <circle cx="1242" cy="489" r="10" fill="#16816F" stroke="#fff" stroke-width="3"/>
+  <text x="1158" y="343" class="axis" style="fill:#B45E1E">Fastest</text>
+  <text x="1160" y="506" class="axis" style="fill:#68518B">Weighted</text>
+  <text x="1257" y="507" class="axis" style="fill:#126B5D">Selected</text>
+
+  <rect x="1032" y="614" width="496" height="54" rx="12" fill="#EAF5F2"/>
+  <text x="1052" y="648" class="body">Keep feasible, distinct routes with lower cost than fastest.</text>
+  <rect x="1032" y="687" width="153" height="75" rx="13" fill="#F2F6F8"/>
+  <text x="1108" y="716" text-anchor="middle" class="metric">44</text>
+  <text x="1108" y="744" text-anchor="middle" class="metricLabel">FRONTIER ROUTES</text>
+  <rect x="1200" y="687" width="153" height="75" rx="13" fill="#F2F6F8"/>
+  <text x="1276" y="716" text-anchor="middle" class="metric">31.7 min</text>
+  <text x="1276" y="744" text-anchor="middle" class="metricLabel">SELECTED ROUTE TIME</text>
+  <rect x="1368" y="687" width="160" height="75" rx="13" fill="#EAF5F2" stroke="#C5E5DC"/>
+  <text x="1448" y="716" text-anchor="middle" class="metric" style="fill:#16816F">−14.1%</text>
+  <text x="1448" y="744" text-anchor="middle" class="metricLabel">MODELED COST</text>
+
+  <text x="56" y="855" class="small">At the destination, the frontier contains routes for which no other route is both faster and lower-cost.</text>
+  <text x="56" y="883" class="small">The chart shows the three reported comparison routes; the application found 44 nondominated routes within the selected budget.</text>
+  <text x="56" y="934" class="small">EcoPath · PM₂.₅-aware, budget-constrained route comparison</text>
+</svg>
